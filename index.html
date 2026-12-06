@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sadhan NP | Web Developer, Data Analyst &amp; Creative Designer</title>
+<meta name="description" content="Sadhan NP is a web developer, data analyst and creative designer, open to digital marketing roles. Websites, Power BI dashboards, graphic design and AI creative work.">
+<meta name="author" content="Sadhan NP">
+<meta name="theme-color" content="#e21b23">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sadhan NP | Portfolio">
+<meta property="og:description" content="Creating digital experiences beyond expectations.">
+<meta property="og:image" content="public/assets/images/projects/web-portfolio.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23fff'/%3E%3Ctext x='10' y='48' font-family='Arial Black,Arial' font-weight='900' font-size='40' fill='%230b0b0b'%3ES%3C/text%3E%3Crect x='42' y='38' width='10' height='10' fill='%23e21b23'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Allura&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sadhan NP","jobTitle":["Web Developer","Data Analyst","Creative Designer"]}</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Sadhan NP, back to top"></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    <a class="cv-link mob-only" href="public/assets/SADHAN_NP_CV.pdf" download="SADHAN_NP_CV.pdf">Download CV</a>
+  </nav>
+  <button class="btn red talk" type="button" data-talk>Let's talk <span aria-hidden="true">↗</span></button>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1 class="headline" id="headline"><span class="hl"><span>SADHAN</span><b class="star" aria-hidden="true">*</b></span><span class="hl"><span>NP</span></span></h1>
+    <p class="sub"><span id="tl1">CREATING DIGITAL EXPERIENCES</span><br><span class="red" id="tl2">BEYOND EXPECTATIONS.</span></p>
+    <p class="intro" id="heroIntro">Web Developer, Data Analyst and Creative Designer.</p>
+    <div class="hero-cta">
+      <a class="view" href="#work"><span class="dot">→</span>View my work</a>
+      <a class="btn line cv-link" href="public/assets/SADHAN_NP_CV.pdf" download="SADHAN_NP_CV.pdf">Download CV ↓</a>
+    </div>
+  </div>
+  <div class="visual">
+    <div class="panel"><p class="based">Based in<br><b id="loc">Kerala, India</b></p><i class="vline"></i></div>
+    <img id="heroImg" src="public/assets/images/hero-cutout.png" alt="Sadhan NP" width="1020" height="1100">
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+        <text><textPath href="#circ" id="badgeText" textLength="462" lengthAdjust="spacing">IT SUPPORT • DATA • MIS • DESIGN • </textPath></text></svg>
+      <span>AVAILABLE<br><b>FOR WORK</b></span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" id="stats" aria-label="At a glance"></section>
+
+<!-- SELECTED WORK -->
+<section class="sec" id="work" aria-labelledby="h-work">
+  <div class="head"><h2 id="h-work" class="big">Selected work</h2><a class="more-link" href="#projects">View all projects ↗</a></div>
+  <div class="selected" id="selected"></div>
+</section>
+
+<!-- ALL PROJECTS -->
+<section class="sec" id="projects" aria-labelledby="h-projects">
+  <div class="head"><h2 id="h-projects" class="big sm">All projects</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div></div>
+  <div class="grid" id="grid"></div>
+  <div class="more" id="moreWrap"><button class="btn line" id="more" type="button">Show all projects</button></div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec services" id="services" aria-labelledby="h-services">
+  <div class="svc-block"><h2 id="h-services" class="big white">Services</h2><span class="arrow" aria-hidden="true">↘</span><p>Every project gets a custom quote.</p></div>
+  <div class="svc-grid" id="svc"></div>
+</section>
+
+<!-- ABOUT + SKILLS -->
+<section class="sec about" id="about" aria-labelledby="h-about">
+  <div class="about-text">
+    <p class="eyebrow">About me</p>
+    <h2 id="h-about" class="big md" ></h2>
+    <p class="open" id="aboutOpen"></p>
+    <p id="aboutIntro"></p>
+    <p id="aboutBg"></p>
+    <p class="sign" id="sign">Sadhan</p>
+  </div>
+  <figure class="about-photo"><span class="red-block"></span><img id="aboutPhoto" src="public/assets/images/about-bw.jpg" alt="Portrait of Sadhan NP" width="900" height="1200" loading="lazy"></figure>
+  <div class="skills" id="skills">
+    <p class="eyebrow">Skills</p>
+    <div id="bars"></div>
+    <ul class="chips" id="moreSkills"></ul>
+    <a class="btn line cv-link" href="public/assets/SADHAN_NP_CV.pdf" download="SADHAN_NP_CV.pdf">Download resume ↓</a>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="sec timeline-sec" aria-labelledby="h-exp">
+  <h2 id="h-exp" class="big sm">Education &amp; experience</h2>
+  <ol class="timeline" id="timeline"></ol>
+</section>
+
+<!-- TOOLS -->
+<section class="tools" aria-label="Tools I use"><h2>Tools I use</h2><div class="tool-row" id="tools"></div></section>
+
+<!-- CONTACT / FOOTER -->
+<section class="cta" id="contact" aria-labelledby="h-cta">
+  <div class="cta-red">
+    <h2 id="h-cta">Let's create something amazing.</h2>
+    <button class="circle" type="button" data-talk aria-label="Send me a message">↗</button>
+  </div>
+  <div class="cta-col"><h3>Get in touch</h3><ul id="touch"></ul></div>
+  <div class="cta-col"><h3>Follow</h3><ul id="follow"></ul></div>
+</section>
+</main>
+
+<footer class="foot"><span>© <span id="year">2026</span> Sadhan NP</span><span>All rights reserved</span></footer>
+
+<!-- Contact form -->
+<dialog id="talk" aria-labelledby="talkT">
+  <button class="x" data-close aria-label="Close">×</button>
+  <h3 id="talkT">Let's talk</h3>
+  <p class="muted">Tell me about your project or role and I'll reply soon.</p>
+  <form id="form" novalidate>
+    <div class="row2"><label for="fName">Name<input id="fName" autocomplete="name" required></label><label for="fEmail">Email<input id="fEmail" type="email" autocomplete="email" required></label></div>
+    <label for="fSubject">Subject<input id="fSubject" required></label>
+    <label for="fMsg">Message<textarea id="fMsg" rows="5" required></textarea></label>
+    <button class="btn red" type="submit">Send message ↗</button>
+    <p class="status" id="status" role="status"></p>
+  </form>
+</dialog>
+
+<!-- Project viewer -->
+<dialog id="viewer" class="viewer" aria-labelledby="vTitle">
+  <button class="x" data-close aria-label="Close">×</button>
+  <img id="vImg" alt="">
+  <div class="v-body"><p class="eyebrow" id="vCat"></p><h3 id="vTitle"></h3><p id="vDesc"></p><ul class="chips" id="vTech"></ul>
+    <div class="v-nav"><button class="btn line" id="vPrev" type="button">← Prev</button><a class="btn red" id="vLink" target="_blank" rel="noopener">View project ↗</a><button class="btn line" id="vNext" type="button">Next →</button></div></div>
+</dialog>
+
+<script src="src/data/portfolio.js"></script>
+<script src="src/js/main.js"></script>
+</body>
+</html>
